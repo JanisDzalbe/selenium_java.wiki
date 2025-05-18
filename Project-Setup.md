@@ -15,6 +15,8 @@ Select "File" -> "New" -> "Project from Version Control..."
 3. Set "URL" and "Directory" for the project
 * Use `https://github.com/JanisDzalbe/selenium_java` for "URL"
 
+![Creating project from Git repo](https://github.com/JanisDzalbe/selenium_java/blob/main/img/setup/copy_clone_url.png)
+
 ![Creating project from Git repo](https://github.com/JanisDzalbe/selenium_java/blob/main/img/setup/git_project_from_vcs.png)
 
 4. Select "Clone"
@@ -37,3 +39,7 @@ Select "File" -> "New" -> "Project from Version Control..."
 ![Reload All Maven Projects](https://github.com/JanisDzalbe/selenium_java/blob/main/img/setup/maven_reload_all.png)
 
 3. In some cases you might need to close and re-open project for all changes to take place
+
+### Driver setup
+
+See [WebDriver Setup](https://github.com/JanisDzalbe/selenium_java/wiki/WebDriver-Setup)
