@@ -19,7 +19,7 @@ To run Selenium tests, we need to download correct drivers for browser and place
 #### Version mismatch
 If error is states that driver does not support Chrome version.
 
-![Chrome driver error](https://github.com/JanisDzalbe/cucumber_java_basic/blob/master/img/chromedriver_version_error.png)
+![Chrome driver error](https://github.com/JanisDzalbe/cucumber_java/blob/main/img/drivers/chromedriver_version_error.png)
 
 1. Check what version the driver is for by opening it in terminal (e.g.  cmd)
 
@@ -30,12 +30,12 @@ If error is states that driver does not support Chrome version.
 #### Mac error when trying to open chromedriver
 Error: `"chromedriver" cannot be opened because the developer cannot be verified"`
 
-![Mac error](https://github.com/JanisDzalbe/cucumber_java_basic/blob/master/img/mac_error.png)
+![Mac error](https://github.com/JanisDzalbe/cucumber_java/blob/main/img/drivers/mac_error.png)
 
 1. Open terminal
 2. Go into the "project folder"/lib"
-E.g., if you cloned project to /Users/username/code/cucumber_java_basic, do:
-`cd /Users/username/code/cucumber_java_basic/lib`
+E.g., if you cloned project to /Users/username/code/selenium_java, do:
+`cd /Users/username/code/selenium_java/lib`
 3. Then execute:
 `xattr -d com.apple.quarantine chromedriver`
 (this will remove extended attribute "com.apple.quarantine" from chromedriver file)
