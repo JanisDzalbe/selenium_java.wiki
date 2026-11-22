@@ -6,7 +6,7 @@ To run Selenium tests, we need to download correct drivers for browser and place
 1. Check your browser version: Help -> About Google Chrome
 
 ![Chrome for Testing](https://github.com/JanisDzalbe/selenium_java/blob/main/img/drivers/chrome_version.png)
-So in this case the version is 136 and any chromedriver with version 136 will work.
+So in this case the version is **158**.0.8127.37 and any chromedriver with version **158 **will work.
 
 2. Go to [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/)
 
