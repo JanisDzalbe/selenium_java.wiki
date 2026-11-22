@@ -3,17 +3,17 @@
 1. Open IntelliJ IDEA
 2. Create new project from GIT repository
 * If no project is opened, then
-Select "Projects" and then "Clone Repository"
+In "Projects and Files" section select "Clone Repository"
 
 ![New Project from Welcome screen](https://github.com/JanisDzalbe/selenium_java/blob/main/img/setup/new_project_get_from_vcs.png)
 
 * If existing project is opened, then
-Select "File" -> "New" -> "Project from Version Control..."
+Select "File" -> "New" -> "Get from Version Control..."
 
 ![New Project from Development screen](https://github.com/JanisDzalbe/selenium_java/blob/main/img/setup/new_project_get_from_vcs_2.png)
 
 3. Set "URL" and "Directory" for the project
-* Use `https://github.com/JanisDzalbe/selenium_java` for "URL"
+* Use `https://github.com/JanisDzalbe/selenium_java.git` for "URL"
 
 ![Creating project from Git repo](https://github.com/JanisDzalbe/selenium_java/blob/main/img/setup/copy_clone_url.png)
 
@@ -21,6 +21,9 @@ Select "File" -> "New" -> "Project from Version Control..."
 
 4. Select "Clone"
 * Select how to open project if asked - "This Window" or "New Window" (presence of this pop-up is controlled by user settings)
+* Select "Trust Project" if prompted
+
+![Trust Project created from Git repo](https://github.com/JanisDzalbe/selenium_java/blob/main/img/setup/new_project_trust.png)
 
 ### Setting up Java and libraries
 1. Select "File" -> "Project Structure..."
